@@ -20,8 +20,7 @@ Every session started from a handoff prompt reads this file first. It holds what
 ## Commits, PRs, issues
 
 - Commit subjects are one imperative sentence ("Add the Backtest screen"), with a body when the why is not obvious. PRs are squash-merged and their title ends in `(#n)`.
-- 21 of the 24 commits end with a `Co-Authored-By:` line; the 3 without are the first two commits and the last squash merge. Follow the attribution line the session is given.
-- (to confirm: are `Co-Authored-By` and "Generated with Claude Code" wanted in commits and PR bodies here? The history says yes, mostly; the cosyarc1950 rule says never.)
+- **Attribution:** commits end with the `Co-Authored-By:` line the session's attribution reminder gives, and PR bodies end with its "Generated with Claude Code" line. Saying that a commit or PR was made with Claude is allowed (the owner, 2026-11-29). Say so in every subagent's prompt.
 - Every page carries the disclaimer `cli.DISCLAIMER`; keep it on any new page.
 
 ## Only the owner
